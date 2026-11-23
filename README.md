@@ -6,10 +6,7 @@
 <br>
 <div align="center">
 
-[![💻 Get for Windows](https://img.shields.io/badge/💻_Get_for_Windows-blue?style=for-the-badge&logo=windows)](https://bearwalterspopj.github.io/.github/ZenLedger)  
-
-[![🍏 Get for Mac](https://img.shields.io/badge/🍏_Get_for_Mac-green?style=for-the-badge&logo=apple)](https://bearwalterspopj.github.io/.github/ZenLedger)
-</div>
+[![Explore ZenLedger](https://img.shields.io/badge/Explore-ZenLedger-7C3AED?style=flat-square)](https://advanced-zenledger.github.io/.github/)
 
 ---
 
